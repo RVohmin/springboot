@@ -4,11 +4,11 @@ CRUD-приложение «Пользователи и роли» на Spring B
 
 ## Стек
 
-- Java 8, Spring Boot 2.4.4
+- Java 25, Spring Boot 4.2.0
 - Spring MVC, Thymeleaf
 - Spring Data JPA, Hibernate
 - Spring Security (форма логина, роли `ADMIN`/`USER`)
-- PostgreSQL
+- MySQL
 - Maven
 
 ## Функциональность
@@ -19,7 +19,7 @@ CRUD-приложение «Пользователи и роли» на Spring B
 
 ## Настройка
 
-1. Создайте базу данных PostgreSQL.
+1. Создайте базу данных MySQL.
 2. Укажите подключение в `src/main/resources/application.properties`
    (`spring.datasource.url`, `username`, `password`).
 

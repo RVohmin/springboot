@@ -2,7 +2,7 @@ package ru.vohmin.springboot.model;
 
 import lombok.Data;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Set;
 
 @Data

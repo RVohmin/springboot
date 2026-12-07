@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.RequestParam;
 import ru.vohmin.springboot.model.User;
 import ru.vohmin.springboot.service.UserService;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
 import java.security.Principal;
 
 @Controller
